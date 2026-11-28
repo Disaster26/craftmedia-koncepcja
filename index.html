@@ -7,6 +7,10 @@
 <title>Car audio Warszawa - Craft Media | multimedia, wygłuszanie, zabezpieczenia</title>
 <meta name="description" content="Craft Media, Warszawa-Wawer, ul. Potockich 62: montaż car audio i multimediów, wygłuszanie, oklejanie foliami, alarmy i GPS, doposażenie łodzi. Od 2002 roku. Tel. 501 184 577.">
 <meta name="theme-color" content="#0E0F11">
+<meta property="og:title" content="Car audio Warszawa - Craft Media | multimedia, wygłuszanie, zabezpieczenia">
+<meta property="og:description" content="Craft Media, Warszawa-Wawer, ul. Potockich 62: montaż car audio i multimediów, wygłuszanie, oklejanie foliami, alarmy i GPS, doposażenie łodzi. Od 2002 roku. Tel. 501 184 577.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch.png">
 <link rel="preload" as="image" href="img/hero-m-760.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-760.webp 760w" imagesizes="100vw" media="(max-width:899px)" fetchpriority="high">
@@ -257,7 +261,101 @@ form .btn{margin-top:22px;width:100%}
 .wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
 .wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+/* podstrony */
+.nav a.on::after{transform:scaleX(1)}
+body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.ph-hero{background:var(--ink);color:#fff;padding-top:var(--hh);display:grid}
+.ph-txt{padding:clamp(26px,4vw,64px) 16px clamp(34px,4vw,72px);display:flex;flex-direction:column;justify-content:center}
+.ph-txt .sig{color:rgba(255,255,255,.3);--pk:28px;width:min(100%,360px);margin-bottom:10px}
+.crumb{font:500 14px/1.4 Saira,sans-serif;color:rgba(255,255,255,.6);margin-bottom:14px}
+.crumb a{text-decoration:none;color:rgba(255,255,255,.8)}.crumb a:hover{color:#fff}
+.ph-hero h1{font-size:clamp(31px,2.6vw + 16px,66px);max-width:20ch}
+.ph-hero .lead{margin-top:16px;max-width:52ch;font-size:clamp(17px,.3vw + 15.6px,20px);color:rgba(255,255,255,.84)}
+.ph-btns{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.ph-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:#1d1f23}
+.ph-img img{width:100%;height:100%;object-fit:cover}
+.ph-hero.bez{grid-template-columns:1fr}.ph-hero.bez .ph-txt{width:var(--w);margin:0 auto;padding-inline:0}
+@media (min-width:1000px){
+ .ph-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(76vh,860px)}
+ .ph-txt{padding-left:calc((100vw - var(--w))/2);padding-right:clamp(32px,4vw,80px)}
+ .ph-img{aspect-ratio:auto;min-height:100%}
+ .ph-img img{position:absolute;inset:0}
+ .ph-hero.bez{min-height:0}
+}
+.u-g{display:grid;gap:clamp(32px,5vw,96px);align-items:start}
+@media (min-width:1000px){.u-g{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.u-g .txt>p{font-size:1.04em}
+.pkt{list-style:none;margin:0;padding:0;display:grid}
+.pkt li{padding:18px 0;border-top:1px solid #C9CED6;display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+.pkt li:last-child{border-bottom:1px solid #C9CED6}
+.pkt li::before{content:"";grid-row:1/3;width:18px;height:3px;background:var(--red);margin-top:12px}
+.pkt b{font:700 20px/1.3 Saira,sans-serif}
+.pkt span{color:var(--mut);font-size:15.5px}
+.box{background:var(--sz);padding:clamp(22px,2.6vw,40px)}
+.box h2{font-size:clamp(23px,1vw + 18px,32px);margin-bottom:8px}
+.gg{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:700px){.gg{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+@media (min-width:1200px){.gg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.gg button{display:block;width:100%;padding:0;border:0;cursor:zoom-in;aspect-ratio:4/3;overflow:hidden;background:#1d1f23}
+.gg button img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.3,.7,.4,1)}
+.gg button:hover img{transform:scale(1.04)}
+.h3s{font-size:clamp(24px,1.2vw + 18px,38px);margin-bottom:clamp(18px,2vw,28px)}
+.vids{display:grid;gap:clamp(18px,2vw,28px)}
+@media (min-width:800px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1400px){.vids.v3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.vid{margin:0}
+.vid button,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#1d1f23 center/cover no-repeat;cursor:pointer;position:relative}
+.vid .play{position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;background:var(--red);clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%);transition:background-color .2s ease}
+.vid .play::after{content:"";position:absolute;left:31px;top:16px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #fff}
+.vid button:hover .play{background:var(--red2)}
+.vid figcaption{margin-top:10px;font:500 16px/1.35 Saira,sans-serif}
+.real .vid figcaption{color:rgba(255,255,255,.88)}
+.cta{background:var(--ink);color:#fff;padding:clamp(44px,5vw,84px) 0}
+.cta .wrap{display:grid;gap:22px 48px;align-items:center}
+@media (min-width:1000px){.cta .wrap{grid-template-columns:minmax(0,1fr) auto}}
+.cta h2{font-size:clamp(27px,1.6vw + 18px,46px)}
+.cta p{margin-top:10px;color:rgba(255,255,255,.75);max-width:60ch}
+.cta-b{display:flex;flex-wrap:wrap;gap:12px}
+.inne{display:grid;gap:10px;grid-template-columns:1fr}
+@media (min-width:600px){.inne{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){.inne{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.inne a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:0 20px;border:1.5px solid var(--line);text-decoration:none;font:600 18px/1.2 Saira,sans-serif;transition:border-color .2s ease,color .2s ease}
+.inne a::after{content:"";flex:none;width:9px;height:9px;border:solid var(--red);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.inne a:hover{border-color:var(--red);color:var(--red)}
+.of a.of-l{position:absolute;inset:0;z-index:1}
+.of .more{display:inline-flex;margin-top:10px;font:600 15px/1 Saira,sans-serif;color:var(--red);gap:8px;align-items:center}
+.of .more svg{width:20px;height:12px}
+.of:hover h3{color:var(--red)}
+.sec-more{margin-top:clamp(28px,3vw,44px)}
+.real .sec-more{width:var(--w);margin-inline:auto}
+.ofl{display:grid;gap:clamp(40px,5vw,88px)}
+.ofl article{display:grid;gap:22px clamp(28px,4vw,72px);align-items:center}
+@media (min-width:900px){.ofl article{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.ofl article:nth-child(even) .ofl-ph{order:2}}
+.ofl-ph{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--sz)}
+.ofl-ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.3,.7,.4,1)}
+.ofl-ph:hover img{transform:scale(1.04)}
+.ofl h2{font-size:clamp(26px,1.4vw + 18px,44px)}
+.ofl p{margin-top:12px;color:var(--ink2);max-width:58ch}
+.ofl .btn{margin-top:22px}
+.rz{scroll-margin-top:calc(var(--hh) + 16px)}
+.rz+.rz{margin-top:clamp(44px,5vw,80px)}
+.rz-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.16)}
+.rz-h h2{font-size:clamp(23px,1.1vw + 18px,36px)}
+.rz-h span{font:500 15px/1 Saira,sans-serif;color:rgba(255,255,255,.6);flex:none}
+.rz-nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(36px,4vw,60px)}
+.rz-nav a{display:inline-flex;align-items:center;min-height:42px;padding:0 14px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font:500 15px/1 Saira,sans-serif;color:rgba(255,255,255,.88)}
+.rz-nav a:hover{border-color:var(--red);background:var(--red);color:#fff}
+.doc{max-width:820px}
+.doc h2{font-size:clamp(22px,.8vw + 18px,30px);margin:36px 0 10px}
+.doc p,.doc li{color:var(--ink2)}
+.doc p+p{margin-top:12px}
+.doc ul{padding-left:20px;margin:10px 0 0}
+.doc li+li{margin-top:6px}
+.ft-g{grid-template-columns:1fr 1fr}
+@media (min-width:900px){.ft-g{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoPartsStore", "name": "CRAFT Krzysztof Bujanowicz (Craft Media)", "url": "https://craftmedia.pl/", "telephone": "+48501184577", "email": "info@craftmedia.pl", "foundingDate": "2002", "address": {"@type": "PostalAddress", "streetAddress": "ul. Potockich 62", "postalCode": "04-534", "addressLocality": "Warszawa", "addressRegion": "mazowieckie", "addressCountry": "PL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}], "sameAs": ["https://www.instagram.com/craftmedia.pl/", "https://www.facebook.com/craftmediapl/", "https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q"], "vatID": "PL1131270640"}</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -268,12 +366,9 @@ form .btn{margin-top:22px;width:100%}
 
 <header class="hd" id="hd">
  <div class="wrap">
-  <a class="logo" href="#top" aria-label="Craft Media - strona główna"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
+  <a class="logo" href="./" aria-label="Craft Media - strona główna"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
   <nav class="nav" aria-label="Menu główne">
-   <a href="#oferta">Oferta</a>
-   <a href="#realizacje">Realizacje</a>
-   <a href="#o-firmie">O firmie</a>
-   <a href="#kontakt">Kontakt</a>
+   <a href="oferta.html">Oferta</a><a href="realizacje.html">Realizacje</a><a href="o-firmie.html">O firmie</a><a href="kontakt.html">Kontakt</a>
    <span class="sep" aria-hidden="true"></span>
    <a class="soc" href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
    <a class="soc" href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a>
@@ -285,14 +380,15 @@ form .btn{margin-top:22px;width:100%}
 
 <div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
  <div class="mnav-top">
-  <a class="logo" href="#top" aria-label="Craft Media - strona główna" style="color:var(--ink)"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
+  <a class="logo" href="./" aria-label="Craft Media - strona główna" style="color:var(--ink)"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
   <button class="mnav-x" id="mnavx" aria-label="Zamknij menu">&times;</button>
  </div>
  <ul>
-  <li><a href="#oferta">Oferta</a></li>
-  <li><a href="#realizacje">Realizacje</a></li>
-  <li><a href="#o-firmie">O firmie</a></li>
-  <li><a href="#kontakt">Kontakt i dojazd</a></li>
+  <li><a href="oferta.html">Oferta</a></li>
+  <li class="mn-s"><a href="car-audio.html">Car audio</a></li><li class="mn-s"><a href="multimedia.html">Multimedia</a></li><li class="mn-s"><a href="wygluszanie.html">Wygłuszanie</a></li><li class="mn-s"><a href="oklejanie-foliami.html">Oklejanie foliami</a></li><li class="mn-s"><a href="zabezpieczenia.html">Zabezpieczenia</a></li><li class="mn-s"><a href="lodzie-i-jachty.html">Łodzie i jachty</a></li>
+  <li><a href="realizacje.html">Realizacje</a></li>
+  <li><a href="o-firmie.html">O firmie</a></li>
+  <li><a href="kontakt.html">Kontakt i dojazd</a></li>
  </ul>
  <div class="mnav-soc">
   <a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
@@ -314,7 +410,7 @@ form .btn{margin-top:22px;width:100%}
  <div class="wrap hero-in">
   <h1>Car audio i multimedia w&nbsp;Warszawie - montaż, który wygląda jak fabryczny</h1>
   <p class="lead">Od 2002 roku modernizujemy audio i wideo w samochodach, łodziach i jachtach - niezależnie od marki, modelu czy wieku auta.</p>
-  <a class="btn" href="#realizacje">Zobacz realizacje <svg aria-hidden="true"><use href="#imp"/></svg></a>
+  <a class="btn" href="realizacje.html">Zobacz realizacje <svg aria-hidden="true"><use href="#imp"/></svg></a>
   <p class="info">Tel. <a href="tel:+48501184577">501 184 577</a> · <span style="white-space:nowrap">ul. Potockich 62, Warszawa-Wawer</span></p>
  </div>
 </section>
@@ -327,16 +423,16 @@ form .btn{margin-top:22px;width:100%}
    <p>Sprzedaż i montaż sprzętu w jednym miejscu. Każdy element dopasowujemy tak, żeby nie odbierał funkcji wnętrza i wyglądał, jakby był w aucie od nowości.</p>
   </div>
   <div class="of-grid">
-   <figure class="of"><div class="ph"><img src="img/of-audio-440.webp" srcset="img/of-audio-440.webp 440w, img/of-audio-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Głośnik zamontowany w podłodze bagażnika" loading="lazy" decoding="async"></div><h3>Car audio</h3><p>Radia, głośniki i wzmacniacze z montażem w każdym modelu auta, z obsługą USB i urządzeń Apple.</p></figure>
-   <figure class="of"><div class="ph"><img src="img/of-multi-440.webp" srcset="img/of-multi-440.webp 440w, img/of-multi-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Ekran multimedialny z obrazem kamery cofania w Mercedesie G 6x6" loading="lazy" decoding="async"></div><h3>Multimedia</h3><p>Ekrany, systemy multimedialne, kamery i wideorejestratory. Auto staje się centrum rozrywki.</p></figure>
-   <figure class="of"><div class="ph"><img src="img/of-wygl-440.webp" srcset="img/of-wygl-440.webp 440w, img/of-wygl-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Rozebrane wnętrze samochodu podczas wygłuszania" loading="lazy" decoding="async"></div><h3>Wygłuszanie</h3><p>Maty DYNAMAT, GLADEN i STP: czystszy dźwięk i mniej hałasu z zewnątrz w czasie jazdy.</p></figure>
-   <figure class="of"><div class="ph"><img src="img/of-folie-440.webp" srcset="img/of-folie-440.webp 440w, img/of-folie-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Lusterko czarnego Mercedesa klasy V" loading="lazy" decoding="async"></div><h3>Oklejanie foliami</h3><p>Profesjonalne oklejanie samochodów foliami w Warszawie.</p></figure>
-   <figure class="of"><div class="ph"><img src="img/of-zabezp-440.webp" srcset="img/of-zabezp-440.webp 440w, img/of-zabezp-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Kluczyk samochodowy w dłoni" loading="lazy" decoding="async"></div><h3>Zabezpieczenia</h3><p>Alarmy, immobilizery, Igla i lokalizatory GPS z powiadomieniem SMS. Dla aut i łodzi.</p></figure>
-   <figure class="of"><div class="ph"><img src="img/of-lodzie-440.webp" srcset="img/of-lodzie-440.webp 440w, img/of-lodzie-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Łódź motorowa na przyczepie w hali Craft" loading="lazy" decoding="async"></div><h3>Łodzie i jachty</h3><p>Nagłośnienie, zabudowy, przeróbki i modyfikacje łodzi i jachtów.</p></figure>
+   <figure class="of"><a class="of-l" href="car-audio.html" aria-label="Car audio - więcej"></a><div class="ph"><img src="img/of-audio-440.webp" srcset="img/of-audio-440.webp 440w, img/of-audio-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Głośnik zamontowany w podłodze bagażnika" loading="lazy" decoding="async"></div><h3>Car audio</h3><p>Radia, głośniki i wzmacniacze z montażem w każdym modelu auta, z obsługą USB i urządzeń Apple.</p><span class="more">Więcej <svg aria-hidden="true"><use href="#imp"/></svg></span></figure>
+   <figure class="of"><a class="of-l" href="multimedia.html" aria-label="Multimedia - więcej"></a><div class="ph"><img src="img/of-multi-440.webp" srcset="img/of-multi-440.webp 440w, img/of-multi-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Ekran multimedialny z obrazem kamery cofania w Mercedesie G 6x6" loading="lazy" decoding="async"></div><h3>Multimedia</h3><p>Ekrany, systemy multimedialne, kamery i wideorejestratory. Auto staje się centrum rozrywki.</p><span class="more">Więcej <svg aria-hidden="true"><use href="#imp"/></svg></span></figure>
+   <figure class="of"><a class="of-l" href="wygluszanie.html" aria-label="Wygłuszanie - więcej"></a><div class="ph"><img src="img/of-wygl-440.webp" srcset="img/of-wygl-440.webp 440w, img/of-wygl-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Rozebrane wnętrze samochodu podczas wygłuszania" loading="lazy" decoding="async"></div><h3>Wygłuszanie</h3><p>Maty DYNAMAT, GLADEN i STP: czystszy dźwięk i mniej hałasu z zewnątrz w czasie jazdy.</p><span class="more">Więcej <svg aria-hidden="true"><use href="#imp"/></svg></span></figure>
+   <figure class="of"><a class="of-l" href="oklejanie-foliami.html" aria-label="Oklejanie foliami - więcej"></a><div class="ph"><img src="img/of-folie-440.webp" srcset="img/of-folie-440.webp 440w, img/of-folie-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Lusterko czarnego Mercedesa klasy V" loading="lazy" decoding="async"></div><h3>Oklejanie foliami</h3><p>Profesjonalne oklejanie samochodów foliami w Warszawie.</p><span class="more">Więcej <svg aria-hidden="true"><use href="#imp"/></svg></span></figure>
+   <figure class="of"><a class="of-l" href="zabezpieczenia.html" aria-label="Zabezpieczenia - więcej"></a><div class="ph"><img src="img/of-zabezp-440.webp" srcset="img/of-zabezp-440.webp 440w, img/of-zabezp-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Kluczyk samochodowy w dłoni" loading="lazy" decoding="async"></div><h3>Zabezpieczenia</h3><p>Alarmy, immobilizery, Igla i lokalizatory GPS z powiadomieniem SMS. Dla aut i łodzi.</p><span class="more">Więcej <svg aria-hidden="true"><use href="#imp"/></svg></span></figure>
+   <figure class="of"><a class="of-l" href="lodzie-i-jachty.html" aria-label="Łodzie i jachty - więcej"></a><div class="ph"><img src="img/of-lodzie-440.webp" srcset="img/of-lodzie-440.webp 440w, img/of-lodzie-720.webp 720w" sizes="(min-width:1600px) 15vw, (min-width:1000px) 30vw, 46vw" width="720" height="540" alt="Łódź motorowa na przyczepie w hali Craft" loading="lazy" decoding="async"></div><h3>Łodzie i jachty</h3><p>Nagłośnienie, zabudowy, przeróbki i modyfikacje łodzi i jachtów.</p><span class="more">Więcej <svg aria-hidden="true"><use href="#imp"/></svg></span></figure>
   </div>
   <div class="of-cta">
    <p>Nie wiesz, co da się zrobić w Twoim aucie? Napisz markę i model - doradzimy i przygotujemy wstępną wycenę.</p>
-   <a class="btn dk" href="#kontakt">Zapytaj o wycenę <svg aria-hidden="true"><use href="#imp"/></svg></a>
+   <a class="btn dk" href="kontakt.html">Zapytaj o wycenę <svg aria-hidden="true"><use href="#imp"/></svg></a>
   </div>
  </div>
 </section>
@@ -350,7 +446,7 @@ form .btn{margin-top:22px;width:100%}
   </div>
  </div>
  <div class="gal">
-  <div class="gal-top"><span class="cnt" id="cnt">13 realizacji</span><div class="arr"><button aria-label="Przewiń w lewo" data-s="-1"></button><button aria-label="Przewiń w prawo" data-s="1"></button></div></div>
+  <div class="gal-top"><span class="cnt">13 realizacji</span><div class="arr"><button aria-label="Przewiń w lewo" data-s="-1"></button><button aria-label="Przewiń w prawo" data-s="1"></button></div></div>
   <div class="strip" data-g="r">
    <figure><button data-big="img/r1-big.webp" data-cap="Mercedes S W222 Long - tylna kanapa i wnętrze"><img src="img/r1-600.webp" srcset="img/r1-600.webp 600w, img/r1-900.webp 900w" sizes="(min-width:1700px) 24vw, (min-width:1280px) 32vw, (min-width:1000px) 40vw, (min-width:700px) 60vw, 86vw" width="900" height="675" alt="Mercedes S W222 Long: tylna kanapa i wnętrze" loading="lazy" decoding="async"></button><figcaption><span>01</span>Mercedes S W222 Long</figcaption></figure>
    <figure><button data-big="img/r2-big.webp" data-cap="Bentley Bentayga - wnętrze"><img src="img/r2-600.webp" srcset="img/r2-600.webp 600w, img/r2-900.webp 900w" sizes="(min-width:1700px) 24vw, (min-width:1280px) 32vw, (min-width:1000px) 40vw, (min-width:700px) 60vw, 86vw" width="900" height="675" alt="Bentley Bentayga: wnętrze" loading="lazy" decoding="async"></button><figcaption><span>02</span>Bentley Bentayga</figcaption></figure>
@@ -367,6 +463,7 @@ form .btn{margin-top:22px;width:100%}
    <figure><button data-big="img/r13-big.webp" data-cap="Galeon 640 - jacht w porcie"><img src="img/r13-600.webp" srcset="img/r13-600.webp 600w, img/r13-900.webp 900w" sizes="(min-width:1700px) 24vw, (min-width:1280px) 32vw, (min-width:1000px) 40vw, (min-width:700px) 60vw, 86vw" width="900" height="675" alt="Galeon 640: jacht w porcie" loading="lazy" decoding="async"></button><figcaption><span>13</span>Galeon 640</figcaption></figure>
   </div>
  </div>
+ <div class="sec-more"><a class="btn" href="realizacje.html">Wszystkie realizacje i filmy <svg aria-hidden="true"><use href="#imp"/></svg></a></div>
  <div class="social">
   <div>
    <h3>Najnowsze realizacje na Instagramie i Facebooku</h3>
@@ -397,6 +494,7 @@ form .btn{margin-top:22px;width:100%}
      <li><b>Sprawdzone materiały</b><span>do wygłuszeń używamy mat DYNAMAT, GLADEN i STP</span></li>
      <li><b>Dla firm i flot</b><span>salony, importerzy, floty; rabaty dla stałych klientów</span></li>
     </ul>
+    <div class="sec-more"><a class="btn dk" href="o-firmie.html">Więcej o firmie <svg aria-hidden="true"><use href="#imp"/></svg></a></div>
    </div>
    <div class="fotos" data-g="o">
     <button class="f1" data-big="img/onas-960.webp" data-cap="Wnętrze z ekranem multimedialnym i czerwonym podświetleniem"><img src="img/onas-600.webp" srcset="img/onas-600.webp 600w, img/onas-960.webp 960w" sizes="(min-width:1000px) 45vw, 92vw" width="960" height="720" alt="Wnętrze samochodu z ekranem multimedialnym i czerwonym podświetleniem" loading="lazy" decoding="async"></button>
@@ -446,7 +544,7 @@ form .btn{margin-top:22px;width:100%}
     </label>
    </div>
    <div class="f-row"><label>Wiadomość<textarea name="msg" placeholder="Co chcesz zamontować albo zmienić?"></textarea></label></div>
-   <label class="f-chk"><input type="checkbox" required> <span>Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na zapytanie.</span></label>
+   <label class="f-chk"><input type="checkbox" required> <span>Zgadzam się na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Więcej w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</span></label>
    <button class="btn" type="submit">Wyślij zapytanie <svg aria-hidden="true"><use href="#imp"/></svg></button>
    <p class="f-ok" id="fok" hidden>To podgląd strony - formularz nie wysyła jeszcze wiadomości.</p>
   </form>
@@ -459,11 +557,12 @@ form .btn{margin-top:22px;width:100%}
   <div class="sig" aria-hidden="true"><svg><use href="#pk"/></svg></div>
   <div class="ft-g">
    <div>
-    <a class="logo" href="#top" aria-label="Craft Media - do góry"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
+    <a class="logo" href="./" aria-label="Craft Media - strona główna"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
     <p class="ft-claim">Car audio, multimedia, wygłuszanie i zabezpieczenia pojazdów oraz łodzi. Warszawa-Wawer, od 2002 roku.</p>
    </div>
-   <div><h4>Kontakt</h4><ul><li><a href="tel:+48501184577">501 184 577</a></li><li><a href="tel:+48227409070">22 740 90 70</a></li><li><a href="mailto:info@craftmedia.pl">info@craftmedia.pl</a></li><li>ul. Potockich 62, Warszawa</li></ul></div>
-   <div><h4>Strona</h4><ul><li><a href="#oferta">Oferta</a></li><li><a href="#realizacje">Realizacje</a></li><li><a href="#o-firmie">O firmie</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
+   <div><h4>Oferta</h4><ul><li><a href="car-audio.html">Car audio</a></li><li><a href="multimedia.html">Multimedia</a></li><li><a href="wygluszanie.html">Wygłuszanie</a></li><li><a href="oklejanie-foliami.html">Oklejanie foliami</a></li><li><a href="zabezpieczenia.html">Zabezpieczenia</a></li><li><a href="lodzie-i-jachty.html">Łodzie i jachty</a></li></ul></div>
+   <div><h4>Strona</h4><ul><li><a href="realizacje.html">Realizacje</a></li><li><a href="realizacje.html#filmy">Filmy</a></li><li><a href="o-firmie.html">O firmie</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li></ul></div>
+   <div><h4>Kontakt</h4><ul><li><a href="tel:+48501184577">501 184 577</a></li><li><a href="tel:+48227409070">22 740 90 70</a></li><li><a href="mailto:info@craftmedia.pl">info@craftmedia.pl</a></li><li>ul. Potockich 62<br>04-534 Warszawa-Wawer</li><li>pon.-pt. 9:00-17:00</li></ul></div>
    <div><h4>Obserwuj</h4><ul><li><a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a></li></ul></div>
   </div>
   <div class="ft-bot">
@@ -488,21 +587,21 @@ form .btn{margin-top:22px;width:100%}
 (function(){
 var d=document,hd=d.getElementById('hd'),mb=d.getElementById('mbar'),hero=d.querySelector('.hero');
 d.getElementById('rok').textContent=new Date().getFullYear();
-function sc(){var y=scrollY;hd.classList.toggle('solid',y>40);mb.classList.toggle('on',y>hero.offsetHeight*.7)}
+function sc(){var y=scrollY;hd.classList.toggle('solid',y>40);mb.classList.toggle('on',y>(hero?hero.offsetHeight*.7:320))}
 addEventListener('scroll',sc,{passive:true});sc();
 var mn=d.getElementById('mnav'),bg=d.getElementById('burger');
 function mo(o){mn.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);d.body.style.overflow=o?'hidden':''}
 bg.onclick=function(){mo(true)};d.getElementById('mnavx').onclick=function(){mo(false)};
 mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mo(false)})});
-var secs=['oferta','realizacje','o-firmie','kontakt'].map(function(i){return d.getElementById(i)}),links=d.querySelectorAll('.nav a[href^="#"]');
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.toggleAttribute('aria-current',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){io.observe(s)})}
+var secs=[],links=[];
+if(0){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.toggleAttribute('aria-current',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){io.observe(s)})}
 function drag(el){var x0,s0,on=false,moved=false;
  el.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;on=true;moved=false;x0=e.clientX;s0=el.scrollLeft;el.classList.add('drag')});
  addEventListener('pointermove',function(e){if(!on)return;var dx=e.clientX-x0;if(Math.abs(dx)>4)moved=true;el.scrollLeft=s0-dx});
  addEventListener('pointerup',function(){if(!on)return;on=false;el.classList.remove('drag');var w=el.firstElementChild.getBoundingClientRect().width+14;el.scrollTo({left:Math.round(el.scrollLeft/w)*w,behavior:'smooth'})});
  el.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
 }
-d.querySelectorAll('.gal').forEach(function(r){var s=r.querySelector('.strip'),bs=r.querySelectorAll('.arr button'),cn=d.getElementById('cnt'),n=s.children.length;drag(s);
+d.querySelectorAll('.gal').forEach(function(r){var s=r.querySelector('.strip'),bs=r.querySelectorAll('.arr button'),cn=r.querySelector('.cnt'),n=s.children.length;drag(s);
  function st(){var w=s.firstElementChild.getBoundingClientRect().width+14,i=Math.round(s.scrollLeft/w)+1,v=Math.max(1,Math.round(s.clientWidth/w));cn.textContent=(v>1?i+'-'+Math.min(n,i+v-1):i)+' / '+n;if(!bs.length)return;bs[0].disabled=s.scrollLeft<4;bs[1].disabled=s.scrollLeft+s.clientWidth>=s.scrollWidth-4}
  s.addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st();
  bs.forEach(function(b){b.onclick=function(){var w=s.firstElementChild.getBoundingClientRect().width+14;s.scrollBy({left:w*(+b.dataset.s),behavior:'smooth'})}})});
@@ -516,8 +615,9 @@ lb.addEventListener('click',function(e){if(e.target===lb)close()});
 addEventListener('keydown',function(e){if(e.key==='Escape'){if(lb.classList.contains('open'))close();else if(mn.classList.contains('open'))mo(false)}if(!lb.classList.contains('open'))return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
 var tx=null;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));tx=null});
 var mp=d.getElementById('mapa');
-if('IntersectionObserver' in window){var mo2=new IntersectionObserver(function(es){if(es[0].isIntersecting){var f=d.createElement('iframe');f.src=mp.dataset.src;f.title='Mapa: ul. Potockich 62, Warszawa-Wawer';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';mp.appendChild(f);mo2.disconnect()}},{rootMargin:'300px'});mo2.observe(mp)}
-d.getElementById('form').addEventListener('submit',function(e){e.preventDefault();d.getElementById('fok').hidden=false});
+if(mp&&'IntersectionObserver' in window){var mo2=new IntersectionObserver(function(es){if(es[0].isIntersecting){var f=d.createElement('iframe');f.src=mp.dataset.src;f.title='Mapa: ul. Potockich 62, Warszawa-Wawer';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';mp.appendChild(f);mo2.disconnect()}},{rootMargin:'300px'});mo2.observe(mp)}
+var fm=d.getElementById('form');if(fm)fm.addEventListener('submit',function(e){e.preventDefault();d.getElementById('fok').hidden=false});
+d.querySelectorAll('[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=d.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.replaceWith(f)})});
 })();
 </script>
 </body>
