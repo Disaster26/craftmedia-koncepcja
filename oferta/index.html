@@ -69,7 +69,7 @@ p{margin:0}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0;height:2px;background:currentColor}
 .burger span::before{top:-8px;width:26px}.burger span::after{top:8px;width:16px}
 @media (min-width:1180px){.nav{display:flex}.burger{display:none}.mnav{display:none}.hd-tel{display:inline-flex;min-height:50px;font-size:16px;padding:0 20px}}
-.mnav{position:fixed;inset:0;z-index:60;background:var(--std) var(--brush);display:flex;flex-direction:column;padding:0 16px calc(24px + env(safe-area-inset-bottom));transform:translateX(100%);transition:transform .3s cubic-bezier(.3,.7,.4,1);visibility:hidden;overflow-y:auto}
+.mnav{position:fixed;inset:0;z-index:60;background-color:var(--std);background-image:var(--brush);display:flex;flex-direction:column;padding:0 16px calc(24px + env(safe-area-inset-bottom));transform:translateX(100%);transition:transform .3s cubic-bezier(.3,.7,.4,1);visibility:hidden;overflow-y:auto}
 .mnav.open{transform:none;visibility:visible}
 .mnav-top{height:var(--hh);flex:none;display:flex;align-items:center;justify-content:space-between}
 .mnav-x{width:48px;height:48px;border:0;background:transparent;font-size:34px;line-height:1;cursor:pointer;color:#fff}
