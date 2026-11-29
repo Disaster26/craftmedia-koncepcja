@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Car audio Warszawa - Craft Media | multimedia, wygłuszanie, zabezpieczenia</title>
 <meta name="description" content="Craft Media, Warszawa-Wawer, ul. Potockich 62: montaż car audio i multimediów, wygłuszanie, oklejanie foliami, alarmy i GPS, doposażenie łodzi. Od 2002 roku. Tel. 501 184 577.">
-<meta name="theme-color" content="#0E0F11">
+<meta name="theme-color" content="#1C1E21">
 <meta property="og:title" content="Car audio Warszawa - Craft Media | multimedia, wygłuszanie, zabezpieczenia">
 <meta property="og:description" content="Craft Media, Warszawa-Wawer, ul. Potockich 62: montaż car audio i multimediów, wygłuszanie, oklejanie foliami, alarmy i GPS, doposażenie łodzi. Od 2002 roku. Tel. 501 184 577.">
 <meta property="og:type" content="website">
@@ -23,11 +23,11 @@
 @font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(/craftmedia-koncepcja/wp-content/themes/craftmedia/assets/fonts/saira-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
 @font-face{font-family:"Archivo";font-style:normal;font-weight:400 800;font-display:swap;src:url(/craftmedia-koncepcja/wp-content/themes/craftmedia/assets/fonts/archivo-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2026}
 @font-face{font-family:"Archivo";font-style:normal;font-weight:400 800;font-display:swap;src:url(/craftmedia-koncepcja/wp-content/themes/craftmedia/assets/fonts/archivo-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
-:root{--red:#D9261C;--red2:#B81E15;--ink:#0E0F11;--ink2:#2A2D33;--mut:#5B6068;--sz:#EEF0F2;--line:#D6DAE0;--hh:68px;--w:calc(100vw - 32px);--pas:calc(100vw - 32px);--gap:clamp(64px,7vw,128px)}
+:root{--red:#D9261C;--red2:#B81E15;--redt:#F4635A;--ink:#121315;--bg:#1C1E21;--st:#25282C;--std:#191B1E;--tx:#F3F4F6;--ink2:#D3D7DC;--mut:#A7ADB5;--sz:#25282C;--line:rgba(255,255,255,.13);--brush:repeating-linear-gradient(180deg,rgba(255,255,255,.026) 0 1px,transparent 1px 3px),repeating-linear-gradient(180deg,rgba(0,0,0,.08) 0 1px,transparent 1px 5px,rgba(255,255,255,.016) 5px 6px,transparent 6px 11px);--sheen:linear-gradient(100deg,rgba(255,255,255,0) 6%,rgba(255,255,255,.045) 32%,rgba(255,255,255,0) 50%,rgba(255,255,255,.03) 74%,rgba(255,255,255,0) 95%);--hh:68px;--w:calc(100vw - 32px);--pas:calc(100vw - 32px);--gap:clamp(64px,7vw,128px)}
 @media (min-width:900px){:root{--hh:92px;--w:min(90vw,1600px);--pas:min(calc(100vw - 2*clamp(16px,3vw,56px)),1840px)}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--hh);-webkit-text-size-adjust:100%}
-body{margin:0;font-family:Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(16.5px,.2vw + 15.6px,18.5px);line-height:1.6;color:var(--ink);background:#fff;overflow-x:hidden}
+body{margin:0;font-family:Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(16.5px,.2vw + 15.6px,18.5px);line-height:1.6;color:var(--tx);background:var(--bg);overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{margin:0;font-family:Saira,"Arial Narrow",system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.005em;text-wrap:balance}
@@ -47,8 +47,8 @@ p{margin:0}
 .btn svg{width:24px;height:14px;flex:none}
 .btn.ol{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7);clip-path:none}
 .btn.ol:hover{background:rgba(255,255,255,.1)}
-.btn.dk{background:var(--ink)}
-.btn.dk:hover{background:#2a2d33}
+.btn.dk{background:#34383E;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.btn.dk:hover{background:#40454C}
 
 /* naglowek */
 .hd{position:fixed;inset:0 0 auto;z-index:50;height:var(--hh);color:#fff;transition:background-color .25s ease,box-shadow .25s ease,color .25s ease}
@@ -64,21 +64,21 @@ p{margin:0}
 .nav .soc:hover{opacity:1}
 .nav .sep{width:1px;height:22px;background:currentColor;opacity:.3}
 .hd-tel{display:none}
-.hd.solid{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.hd.solid{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08),0 1px 0 rgba(0,0,0,.5)}
 .burger{margin-left:auto;width:48px;height:48px;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;color:inherit;padding:0}
 .burger span{display:block;width:26px;height:2px;background:currentColor;position:relative}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0;height:2px;background:currentColor}
 .burger span::before{top:-8px;width:26px}.burger span::after{top:8px;width:16px}
 @media (min-width:1180px){.nav{display:flex}.burger{display:none}.mnav{display:none}.hd-tel{display:inline-flex;min-height:50px;font-size:16px;padding:0 20px}}
-.mnav{position:fixed;inset:0;z-index:60;background:#fff;display:flex;flex-direction:column;padding:0 16px calc(24px + env(safe-area-inset-bottom));transform:translateX(100%);transition:transform .3s cubic-bezier(.3,.7,.4,1);visibility:hidden;overflow-y:auto}
+.mnav{position:fixed;inset:0;z-index:60;background:var(--std) var(--brush);display:flex;flex-direction:column;padding:0 16px calc(24px + env(safe-area-inset-bottom));transform:translateX(100%);transition:transform .3s cubic-bezier(.3,.7,.4,1);visibility:hidden;overflow-y:auto}
 .mnav.open{transform:none;visibility:visible}
 .mnav-top{height:var(--hh);flex:none;display:flex;align-items:center;justify-content:space-between}
-.mnav-x{width:48px;height:48px;border:0;background:transparent;font-size:34px;line-height:1;cursor:pointer;color:var(--ink)}
+.mnav-x{width:48px;height:48px;border:0;background:transparent;font-size:34px;line-height:1;cursor:pointer;color:#fff}
 .mnav ul{list-style:none;margin:16px 0 0;padding:0}
 .mnav li a{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);font:600 25px/1.2 Saira,system-ui,sans-serif;text-decoration:none}
 .mnav li a::after{content:"";width:10px;height:10px;border:solid var(--red);border-width:2px 2px 0 0;transform:rotate(45deg)}
 .mnav-soc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
-.mnav-soc a{display:flex;align-items:center;justify-content:center;min-height:52px;border:1.5px solid var(--ink);text-decoration:none;font:600 16px/1 Saira,sans-serif}
+.mnav-soc a{display:flex;align-items:center;justify-content:center;min-height:52px;border:1.5px solid rgba(255,255,255,.35);text-decoration:none;font:600 16px/1 Saira,sans-serif}
 .mnav-bot{margin-top:auto;padding-top:24px;display:grid;gap:12px}
 .mnav-bot p{color:var(--mut);font-size:15px}
 
@@ -107,7 +107,7 @@ p{margin:0}
 
 /* sekcje */
 .sec{padding:var(--gap) 0}
-.sz{background:var(--sz)}
+.sz{background-color:var(--st);background-image:var(--sheen),var(--brush);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -1px 0 rgba(0,0,0,.4)}
 .sec-h{max-width:900px;margin-bottom:clamp(30px,3.4vw,56px)}
 .sec-h .sig{width:min(100%,420px);margin-bottom:14px;--pk:30px}
 .sec-h h2,.h2{font-size:clamp(31px,2.4vw + 17px,64px)}
@@ -118,7 +118,7 @@ p{margin:0}
 @media (min-width:1000px){.of-grid{grid-template-columns:repeat(3,1fr)}}
 @media (min-width:1600px){.of-grid{grid-template-columns:repeat(6,1fr)}}
 .of{margin:0;position:relative}
-.of .ph{aspect-ratio:4/3;overflow:hidden;background:var(--sz)}
+.of .ph{aspect-ratio:4/3;overflow:hidden;background:#2A2D31}
 .of img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.3,.7,.4,1)}
 .of:hover img{transform:scale(1.04)}
 .of h3{margin-top:16px;font-size:clamp(19px,.6vw + 16.5px,25px);display:flex;align-items:center;gap:10px}
@@ -129,7 +129,7 @@ p{margin:0}
 .of-cta p{max-width:64ch;color:var(--ink2)}
 
 /* realizacje - ciemna sekcja */
-.real{background:var(--ink);color:#fff;padding:var(--gap) 0}
+.real{background-color:var(--std);background-image:var(--sheen),var(--brush);color:#fff;padding:var(--gap) 0}
 .real .sec-h p{color:rgba(255,255,255,.72)}
 .real .sig{color:rgba(255,255,255,.22)}
 .gal-top{width:var(--pas);margin:0 auto 18px;display:flex;align-items:end;justify-content:space-between;gap:16px}
@@ -149,7 +149,7 @@ p{margin:0}
 .strip button img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.3,.7,.4,1);user-select:none;-webkit-user-drag:none}
 .strip button:hover img{transform:scale(1.035)}
 .strip figcaption{margin-top:12px;display:flex;gap:10px;align-items:baseline;font:500 16px/1.3 Saira,sans-serif;color:rgba(255,255,255,.88)}
-.strip figcaption span{font-size:13px;color:var(--red);font-weight:600}
+.strip figcaption span{font-size:13px;color:var(--redt);font-weight:600}
 @media (min-width:700px){.strip figure{flex-basis:calc((100% - 14px)/1.6)}}
 @media (min-width:1000px){.strip figure{flex-basis:calc((100% - 28px)/2.4)}}
 @media (min-width:1280px){.strip figure{flex-basis:calc((100% - 28px)/3)}}
@@ -160,6 +160,9 @@ p{margin:0}
 .social p{margin-top:10px;color:rgba(255,255,255,.72);max-width:60ch}
 .social-b{display:flex;flex-wrap:wrap;gap:12px}
 .social-b .btn{flex:1 1 230px}
+@media (min-width:1000px){.social-b{display:grid;grid-template-columns:repeat(2,minmax(240px,1fr))}}
+.f-row select option{background:#17191C;color:#fff}
+.f-row input::placeholder,.f-row textarea::placeholder{color:#8D939B}
 .social-b small{display:block;font:400 13px/1 Archivo,sans-serif;opacity:.8;margin-top:3px}
 .social-b .btn span{text-align:left}
 
@@ -170,11 +173,11 @@ p{margin:0}
 .txt>p:first-of-type{margin-top:0}
 .fakty{list-style:none;margin:30px 0 0;padding:0;display:grid}
 @media (min-width:600px){.fakty{grid-template-columns:1fr 1fr;column-gap:36px}}
-.fakty li{padding:16px 0;border-top:1px solid #C9CED6}
+.fakty li{padding:16px 0;border-top:1px solid var(--line)}
 .fakty b{display:block;font:700 20px/1.25 Saira,sans-serif}
 .fakty span{display:block;margin-top:4px;font-size:15.5px;color:var(--mut)}
 .fotos{display:grid;gap:14px;grid-template-columns:1fr 1fr}
-.fotos button{display:block;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#dde1e6}
+.fotos button{display:block;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:#2A2D31}
 .fotos button img{width:100%;height:100%;object-fit:cover}
 .fotos .f1{grid-column:1/-1;aspect-ratio:16/10}
 .fotos .f2{aspect-ratio:4/3}
@@ -188,24 +191,24 @@ p{margin:0}
 .kt-dane a{text-decoration:none}
 .kt-tel{display:block;font:700 clamp(30px,1.8vw + 20px,48px)/1.15 Saira,sans-serif;margin-top:clamp(20px,2vw,30px)}
 .kt-tel+.kt-tel{margin-top:4px}
-.kt-tel:hover{color:var(--red)}
+.kt-tel:hover{color:var(--redt)}
 .kt-mail{display:inline-block;margin-top:14px;font-size:1.1em;font-weight:600;border-bottom:2px solid var(--red)}
 .kt-adr{margin-top:28px;display:grid;gap:18px}
 @media (min-width:600px){.kt-adr{grid-template-columns:1fr 1fr}}
-.kt-adr h3{font:600 15px/1.4 Saira,sans-serif;color:var(--red);margin-bottom:4px}
+.kt-adr h3{font:600 15px/1.4 Saira,sans-serif;color:var(--redt);margin-bottom:4px}
 .kt-adr p{font-size:16.5px;color:var(--ink2)}
 .kt-soc{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
-.kt-soc a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1.5px solid var(--ink);font:600 15.5px/1 Saira,sans-serif}
-.kt-soc a:hover{background:var(--ink);color:#fff}
-.mapa{margin-top:28px;aspect-ratio:16/10;background:var(--sz);border:1px solid var(--line)}
+.kt-soc a{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1.5px solid rgba(255,255,255,.35);font:600 15.5px/1 Saira,sans-serif}
+.kt-soc a:hover{background:var(--red);border-color:var(--red);color:#fff}
+.mapa{margin-top:28px;aspect-ratio:16/10;background:var(--st);border:1px solid var(--line)}
 .mapa iframe{width:100%;height:100%;border:0;display:block}
-form{background:var(--sz);padding:clamp(22px,3vw,48px);align-self:start}
+form{background-color:var(--st);background-image:var(--sheen),var(--brush);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 24px 60px -30px rgba(0,0,0,.7);padding:clamp(22px,3vw,48px);align-self:start}
 form h3{font-size:clamp(24px,1vw + 19px,34px)}
 form>p{margin-top:8px;color:var(--mut);font-size:16px}
 .f-row{display:grid;gap:14px;margin-top:16px}
 @media (min-width:600px){.f-row.two{grid-template-columns:1fr 1fr}}
 .f-row label{display:grid;gap:6px;font:600 15px/1.4 Saira,sans-serif}
-.f-row input,.f-row textarea,.f-row select{width:100%;font:400 16px/1.4 Archivo,system-ui,sans-serif;padding:13px 14px;border:1px solid #B5BBC4;border-bottom:2px solid #8E959F;background:#fff;color:var(--ink);border-radius:0}
+.f-row input,.f-row textarea,.f-row select{width:100%;font:400 16px/1.4 Archivo,system-ui,sans-serif;padding:13px 14px;border:1px solid rgba(255,255,255,.16);border-bottom:2px solid rgba(255,255,255,.34);background:#17191C;color:#fff;border-radius:0}
 .f-row input:focus,.f-row textarea:focus,.f-row select:focus{outline:0;border-bottom-color:var(--red);box-shadow:0 2px 0 var(--red)}
 .f-row textarea{min-height:120px;resize:vertical}
 .f-chk{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:15px;cursor:pointer;color:var(--ink2)}
@@ -215,7 +218,7 @@ form .btn{margin-top:22px;width:100%}
 .f-ok{margin-top:14px;font-weight:600}
 
 /* stopka */
-.ft{background:var(--ink);color:rgba(255,255,255,.78);padding:clamp(48px,5vw,80px) 0 calc(28px + env(safe-area-inset-bottom));font-size:15.5px}
+.ft{background:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);color:rgba(255,255,255,.78);padding:clamp(48px,5vw,80px) 0 calc(28px + env(safe-area-inset-bottom));font-size:15.5px}
 .ft .sig{color:rgba(255,255,255,.16);margin-bottom:clamp(28px,3vw,44px);--pk:70%}
 .ft-g{display:grid;grid-template-columns:1fr 1fr;gap:28px 20px}
 @media (min-width:900px){.ft-g{grid-template-columns:2fr 1fr 1fr 1fr}}
@@ -265,8 +268,8 @@ form .btn{margin-top:22px;width:100%}
 
 /* podstrony */
 .nav a.on::after{transform:scaleX(1)}
-body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
-.ph-hero{background:var(--ink);color:#fff;padding-top:var(--hh);display:grid}
+body.sub .hd{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08),0 1px 0 rgba(0,0,0,.5)}
+.ph-hero{background-color:var(--std);background-image:var(--sheen),var(--brush);color:#fff;padding-top:var(--hh);display:grid}
 .ph-txt{padding:clamp(26px,4vw,64px) 16px clamp(34px,4vw,72px);display:flex;flex-direction:column;justify-content:center}
 .ph-txt .sig{color:rgba(255,255,255,.3);--pk:28px;width:min(100%,360px);margin-bottom:10px}
 .crumb{font:500 14px/1.4 Saira,sans-serif;color:rgba(255,255,255,.6);margin-bottom:14px}
@@ -288,12 +291,12 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
 @media (min-width:1000px){.u-g{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
 .u-g .txt>p{font-size:1.04em}
 .pkt{list-style:none;margin:0;padding:0;display:grid}
-.pkt li{padding:18px 0;border-top:1px solid #C9CED6;display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
-.pkt li:last-child{border-bottom:1px solid #C9CED6}
+.pkt li{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+.pkt li:last-child{border-bottom:1px solid var(--line)}
 .pkt li::before{content:"";grid-row:1/3;width:18px;height:3px;background:var(--red);margin-top:12px}
 .pkt b{font:700 20px/1.3 Saira,sans-serif}
 .pkt span{color:var(--mut);font-size:15.5px}
-.box{background:var(--sz);padding:clamp(22px,2.6vw,40px)}
+.box{background-color:var(--st);background-image:var(--sheen),var(--brush);box-shadow:inset 0 1px 0 rgba(255,255,255,.07);padding:clamp(22px,2.6vw,40px)}
 .box h2{font-size:clamp(23px,1vw + 18px,32px);margin-bottom:8px}
 .gg{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (min-width:700px){.gg{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
@@ -312,7 +315,7 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
 .vid button:hover .play{background:var(--red2)}
 .vid figcaption{margin-top:10px;font:500 16px/1.35 Saira,sans-serif}
 .real .vid figcaption{color:rgba(255,255,255,.88)}
-.cta{background:var(--ink);color:#fff;padding:clamp(44px,5vw,84px) 0}
+.cta{background-color:var(--st);background-image:var(--sheen),var(--brush);box-shadow:inset 0 2px 0 var(--red);color:#fff;padding:clamp(44px,5vw,84px) 0}
 .cta .wrap{display:grid;gap:22px 48px;align-items:center}
 @media (min-width:1000px){.cta .wrap{grid-template-columns:minmax(0,1fr) auto}}
 .cta h2{font-size:clamp(27px,1.6vw + 18px,46px)}
@@ -323,17 +326,17 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
 @media (min-width:1100px){.inne{grid-template-columns:repeat(5,minmax(0,1fr))}}
 .inne a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:0 20px;border:1.5px solid var(--line);text-decoration:none;font:600 18px/1.2 Saira,sans-serif;transition:border-color .2s ease,color .2s ease}
 .inne a::after{content:"";flex:none;width:9px;height:9px;border:solid var(--red);border-width:2px 2px 0 0;transform:rotate(45deg)}
-.inne a:hover{border-color:var(--red);color:var(--red)}
+.inne a:hover{border-color:var(--red);color:#fff;background:rgba(217,38,28,.12)}
 .of a.of-l{position:absolute;inset:0;z-index:1}
-.of .more{display:inline-flex;margin-top:10px;font:600 15px/1 Saira,sans-serif;color:var(--red);gap:8px;align-items:center}
+.of .more{display:inline-flex;margin-top:10px;font:600 15px/1 Saira,sans-serif;color:var(--redt);gap:8px;align-items:center}
 .of .more svg{width:20px;height:12px}
-.of:hover h3{color:var(--red)}
+.of:hover h3{color:var(--redt)}
 .sec-more{margin-top:clamp(28px,3vw,44px)}
 .real .sec-more{width:var(--w);margin-inline:auto}
 .ofl{display:grid;gap:clamp(40px,5vw,88px)}
 .ofl article{display:grid;gap:22px clamp(28px,4vw,72px);align-items:center}
 @media (min-width:900px){.ofl article{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.ofl article:nth-child(even) .ofl-ph{order:2}}
-.ofl-ph{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--sz)}
+.ofl-ph{display:block;aspect-ratio:4/3;overflow:hidden;background:#2A2D31}
 .ofl-ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.3,.7,.4,1)}
 .ofl-ph:hover img{transform:scale(1.04)}
 .ofl h2{font-size:clamp(26px,1.4vw + 18px,44px)}
@@ -374,6 +377,8 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
    <span class="sep" aria-hidden="true"></span>
    <a class="soc" href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
    <a class="soc" href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a>
+   <a class="soc" href="#" rel="nofollow" data-brak-adresu>TikTok</a>
+   <a class="soc" href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a>
   </nav>
   <a class="btn hd-tel" href="tel:+48501184577">501 184 577</a>
   <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
@@ -382,7 +387,7 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
 
 <div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
  <div class="mnav-top">
-  <a class="logo" href="/craftmedia-koncepcja/" aria-label="Craft Media - strona główna" style="color:var(--ink)"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
+  <a class="logo" href="/craftmedia-koncepcja/" aria-label="Craft Media - strona główna" style="color:#fff"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
   <button class="mnav-x" id="mnavx" aria-label="Zamknij menu">&times;</button>
  </div>
  <ul>
@@ -395,6 +400,8 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
  <div class="mnav-soc">
   <a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
   <a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a>
+  <a href="#" rel="nofollow" data-brak-adresu>TikTok</a>
+  <a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a>
  </div>
  <div class="mnav-bot">
   <a class="btn" href="tel:+48501184577">Zadzwoń: 501 184 577</a>
@@ -468,12 +475,13 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
  <div class="sec-more"><a class="btn" href="/craftmedia-koncepcja/realizacje/">Wszystkie realizacje i filmy <svg aria-hidden="true"><use href="#imp"/></svg></a></div>
  <div class="social">
   <div>
-   <h3>Najnowsze realizacje na Instagramie i Facebooku</h3>
-   <p>Instagram i Facebook to nasze główne kanały - tam na bieżąco pokazujemy kolejne realizacje. Zajrzyj i napisz do nas tam, gdzie Ci wygodniej.</p>
+   <h3>Najnowsze realizacje w mediach społecznościowych</h3>
+   <p>Instagram, Facebook, TikTok i YouTube to nasze kanały - tam na bieżąco pokazujemy kolejne realizacje. Zajrzyj i napisz do nas tam, gdzie Ci wygodniej.</p>
   </div>
   <div class="social-b">
    <a class="btn" href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener"><span>Instagram<small>@craftmedia.pl</small></span><svg aria-hidden="true"><use href="#imp"/></svg></a>
    <a class="btn ol" href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener"><span>Facebook<small>craftmediapl</small></span><svg aria-hidden="true"><use href="#imp"/></svg></a>
+   <a class="btn ol" href="#" rel="nofollow" data-brak-adresu><span>TikTok</span><svg aria-hidden="true"><use href="#imp"/></svg></a><a class="btn ol" href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener"><span>YouTube</span><svg aria-hidden="true"><use href="#imp"/></svg></a>
   </div>
  </div>
 </section>
@@ -515,6 +523,7 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
    <div class="kt-soc">
     <a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
     <a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a>
+    <a href="#" rel="nofollow" data-brak-adresu>TikTok</a>
     <a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a>
    </div>
    <div class="mapa" id="mapa" data-src="https://maps.google.com/maps?q=ul.%20Potockich%2062%2C%2004-534%20Warszawa&amp;z=15&amp;output=embed" data-title="Mapa: ul. Potockich 62, Warszawa-Wawer"></div>
@@ -555,7 +564,7 @@ body.sub .hd{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
    <div><h3>Oferta</h3><ul><li><a href="/craftmedia-koncepcja/car-audio/">Car audio</a></li><li><a href="/craftmedia-koncepcja/multimedia/">Multimedia</a></li><li><a href="/craftmedia-koncepcja/wygluszanie/">Wygłuszanie</a></li><li><a href="/craftmedia-koncepcja/oklejanie-foliami/">Oklejanie foliami</a></li><li><a href="/craftmedia-koncepcja/zabezpieczenia/">Zabezpieczenia</a></li><li><a href="/craftmedia-koncepcja/lodzie-i-jachty/">Łodzie i jachty</a></li></ul></div>
    <div><h3>Strona</h3><ul><li><a href="/craftmedia-koncepcja/realizacje/">Realizacje</a></li><li><a href="/craftmedia-koncepcja/realizacje/#filmy">Filmy</a></li><li><a href="/craftmedia-koncepcja/o-firmie/">O firmie</a></li><li><a href="/craftmedia-koncepcja/kontakt/">Kontakt</a></li><li><a href="/craftmedia-koncepcja/polityka-prywatnosci/">Polityka prywatności</a></li></ul></div>
    <div><h3>Kontakt</h3><ul><li><a href="tel:+48501184577">501 184 577</a></li><li><a href="mailto:info@craftmedia.pl">info@craftmedia.pl</a></li><li>ul. Potockich 62<br>04-534 Warszawa-Wawer</li><li>pon.-pt. 9:00-17:00</li></ul></div>
-   <div><h3>Obserwuj</h3><ul><li><a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+   <div><h3>Obserwuj</h3><ul><li><a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a></li><li><a href="#" rel="nofollow" data-brak-adresu>TikTok</a></li><li><a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a></li></ul></div>
   </div>
   <div class="ft-bot">
    <span>© <span id="rok">2026</span> CRAFT Krzysztof Bujanowicz · NIP 1131270640</span>
