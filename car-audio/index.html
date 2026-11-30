@@ -55,10 +55,10 @@ p{margin:0}
 .logo{display:block;flex:none;line-height:0;color:inherit}
 .logo svg{width:122px;height:45px}
 @media (min-width:900px){.logo svg{width:168px;height:62px}}
-/* logo w owalnym grafitowym tle, jak na profilach FB i IG */
-.hd .logo,.mnav-top .logo{padding:4px 16px 4px 15px;border-radius:999px;background-color:#2F3237;background-image:radial-gradient(90% 120% at 50% 18%,rgba(255,255,255,.11),rgba(255,255,255,0) 62%),repeating-linear-gradient(180deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),linear-gradient(180deg,#3A3E44,#25282C);box-shadow:inset 0 0 0 2.5px #15161A,inset 0 0 0 4px rgba(214,218,224,.5),0 0 0 1px rgba(0,0,0,.5),0 3px 10px rgba(0,0,0,.35)}
-.hd .logo svg,.mnav-top .logo svg{width:112px;height:41px;stroke:#0E0F11;stroke-width:4px;stroke-linejoin:round;paint-order:stroke;filter:drop-shadow(0 1px 1px rgba(0,0,0,.55))}
-@media (min-width:900px){.hd .logo,.mnav-top .logo{padding:6px 25px 6px 23px}.hd .logo svg,.mnav-top .logo svg{width:154px;height:57px}}
+/* logo w owalnym tle ze stali szczotkowanej, wg wzoru klienta (owal, biały rant, jasny pas światła) */
+.hd .logo,.mnav-top .logo{display:flex;align-items:center;justify-content:center;width:136px;height:60px;padding:0;border-radius:50%;border:2px solid #F4F5F6;background-color:#4A4C50;background-image:repeating-linear-gradient(180deg,rgba(255,255,255,.07) 0 1px,transparent 1px 2px,rgba(0,0,0,.08) 2px 3px,transparent 3px 4px),radial-gradient(22% 85% at 56% 38%,rgba(255,255,255,.1),rgba(255,255,255,0) 72%),radial-gradient(75% 95% at 50% 32%,#606267 0%,#56585D 45%,#36383C 80%,#26282B 100%);box-shadow:0 0 0 1px rgba(0,0,0,.55),inset 0 0 0 1px rgba(0,0,0,.35),inset 0 -6px 12px rgba(0,0,0,.35),0 3px 8px rgba(0,0,0,.45)}
+.hd .logo svg,.mnav-top .logo svg{width:108px;height:40px;overflow:visible;stroke:#0E0F11;stroke-width:4px;stroke-linejoin:round;paint-order:stroke;filter:drop-shadow(1px 1.5px 1px rgba(0,0,0,.65))}
+@media (min-width:900px){.hd .logo,.mnav-top .logo{width:186px;height:82px;border-width:2.5px}.hd .logo svg,.mnav-top .logo svg{width:150px;height:55px}}
 .nav{display:none;margin-left:auto;gap:clamp(18px,2vw,38px);align-items:center}
 .nav a{text-decoration:none;font:500 17px/1 Saira,system-ui,sans-serif;padding:10px 0;position:relative}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
