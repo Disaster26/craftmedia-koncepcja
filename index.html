@@ -362,29 +362,101 @@ body.sub .hd{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.
 .doc li+li{margin-top:6px}
 .ft-g{grid-template-columns:1fr 1fr}
 @media (min-width:900px){.ft-g{grid-template-columns:1.6fr 1fr 1fr 1fr 1fr}}
+
+/* 04.12: naglowek w dwoch rzedach jak na dawnej stronie, ikony social, mniejszy owal logo */
+.ik{width:20px;height:20px;flex:none;fill:currentColor}
+.hd-r{display:none}
+@media (min-width:1180px){
+ .hd-r{display:flex;flex-direction:column;align-items:flex-end;gap:8px;margin-left:auto}
+ .hd-top{display:flex;align-items:center;gap:6px}
+ .hd-top .soc{display:grid;place-items:center;width:36px;height:36px;color:#fff;opacity:.82;border-radius:50%;transition:opacity .2s ease,background-color .2s ease,color .2s ease}
+ .hd-top .soc:hover{opacity:1;background:var(--red)}
+ .hd-top .hd-tel{display:inline-flex;min-height:36px;padding:0 16px;font-size:15px;margin-left:10px;clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%)}
+ .hd .nav{display:flex;margin-left:0;gap:clamp(20px,2vw,34px)}
+ .hd .nav a{font:600 15px/1 Saira,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;padding:6px 0 8px}
+ .hd .nav a::after{bottom:0}
+ .hd .nav a.on{color:#FF5A4F}
+}
+.hd .logo,.mnav-top .logo{width:124px;height:52px;border-width:1.5px}
+.hd .logo svg,.mnav-top .logo svg{width:106px;height:40px}
+@media (min-width:900px){.hd .logo,.mnav-top .logo{width:160px;height:68px;border-width:2px}.hd .logo svg,.mnav-top .logo svg{width:140px;height:52px}}
+.mnav-soc a{gap:10px}
+.mnav-soc .ik{width:22px;height:22px}
+.btn .ik{width:24px;height:24px}
+.social-b .btn{justify-content:flex-start}
+.social-b .btn>svg:last-child{margin-left:auto}
+.kt-soc a{gap:10px}
+.ft ul a{display:inline-flex;align-items:center;gap:10px}
+.ft ul .ik{width:18px;height:18px;opacity:.85}
+
+/* linia sygnalu w hero: za monitorem, w polowie miedzy monitorem a krawedzia ekranu */
+@media (min-width:900px){.hero .sig{--pk:calc(75vw + .16925*max(100vw,150svh) - 32px)}}
+
+/* realizacje: kafelki marek -> modele */
+.mk-wyb{font:600 14px/1 Saira,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--mut);margin:0 0 16px;scroll-margin-top:calc(var(--hh) + 20px)}
+.mk-grid{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:600px){.mk-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+@media (min-width:900px){.mk-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1200px){.mk-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.mk{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:22px 12px 18px;text-decoration:none;color:#fff;background-color:#2A2D32;background-image:var(--sheen),var(--brush);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);position:relative;transition:box-shadow .2s ease,background-color .2s ease}
+.mk::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--red);transform:scaleX(0);transition:transform .25s ease}
+.mk:hover,.mk[aria-current]{background-color:#32363C;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.mk:hover::after,.mk[aria-current]::after{transform:scaleX(1)}
+.mk-l{display:grid;place-items:center;height:66px;width:100%}
+.mk-svg{width:min(112px,80%);height:62px;color:#fff;transition:transform .3s cubic-bezier(.3,.7,.4,1)}
+.mk:hover .mk-svg{transform:scale(1.07)}
+.mk-txt{font:700 17px/1 Saira,sans-serif;letter-spacing:.24em;text-transform:uppercase;padding-left:.24em}
+.mk b{font:600 16px/1.2 Saira,sans-serif;margin-top:6px;text-align:center}
+.mk small{font-size:13.5px;color:var(--mut)}
+.mk-sek{margin-top:clamp(40px,5vw,72px);scroll-margin-top:calc(var(--hh) + 16px)}
+.mk-js .mk-sek[hidden]{display:none}
+.mk-top{display:flex;align-items:center;gap:18px;padding:18px 0;border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16);margin-bottom:22px}
+.mk-top .mk-l{width:92px;height:52px;flex:none}
+.mk-top .mk-svg{width:92px;height:50px}
+.mk-top .mk-txt{font-size:13px;letter-spacing:.12em;padding:0}
+.mk-top h2{font-size:clamp(24px,1.2vw + 18px,38px)}
+.mk-top p{color:var(--mut);font-size:15px;margin-top:4px}
+.mk-wr{margin-left:auto;flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font:600 14.5px/1 Saira,sans-serif}
+.mk-wr::before{content:"";width:8px;height:8px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:10px}
+.mk-wr:hover{background:var(--red);border-color:var(--red)}
+@media (max-width:599px){.mk-top{flex-wrap:wrap;gap:12px 14px}.mk-wr{margin-left:0;width:100%;justify-content:center}}
+.mk-mod{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:clamp(36px,4vw,60px)}
+@media (min-width:700px){.mk-mod{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media (min-width:1200px){.mk-mod{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.md{display:block;text-decoration:none;color:#fff;background:#222529;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.md-i{display:block;aspect-ratio:3/2;overflow:hidden;background:#1d1f23}
+.md-i img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.3,.7,.4,1)}
+.md:hover img{transform:scale(1.04)}
+.md b{display:block;padding:12px 14px 0;font:600 16px/1.25 Saira,sans-serif}
+.md small{display:block;padding:4px 14px 14px;color:var(--mut);font-size:14px;line-height:1.35}
+.md b:last-child{padding-bottom:14px}
+.md:hover b{color:#FF6B61}
+.rz-h h3{font-size:clamp(21px,.9vw + 17px,30px)}
 .ft h3{margin:0 0 10px;font:600 15px/1.3 Saira,sans-serif;color:#fff}.strip figcaption span{color:#FF6B61}.social-b small{opacity:1}.f-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}.f-ok.blad{color:var(--red2)}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoPartsStore","name":"CRAFT Krzysztof Bujanowicz (Craft Media)","url":"/craftmedia-koncepcja/","telephone":"+48501184577","email":"info@craftmedia.pl","foundingDate":"2002","address":{"@type":"PostalAddress","streetAddress":"ul. Potockich 62","postalCode":"04-534","addressLocality":"Warszawa","addressRegion":"mazowieckie","addressCountry":"PL"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"}],"sameAs":["https://www.instagram.com/craftmedia.pl/","https://www.facebook.com/craftmediapl/","https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q"],"vatID":"PL1131270640"}</script><meta name='robots' content='noindex, nofollow' />
 
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="logo" viewBox="0 8 260 96"><path class="ln" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="miter" stroke-miterlimit="20" d="M3 58.5H158l3.5 4 3.5-9 3.5 14L173.5 14l3.5 84 3.5-39.5H190l2.6-35 2.6 35H256"/><path fill="none" stroke="currentColor" stroke-width="10.5" d="M44.5 49.6A13 14.3 0 1 0 44.5 69.4"/><path fill="currentColor" fill-rule="evenodd" d="M60 36H89C99 36 104 42 104 49C104 55 100.5 59 95.5 61L105 82H90L82.5 63.5H74V82H60ZM74 46.5V54H86.5C89.5 54 91 52.5 91 50.2C91 48 89.5 46.5 86.5 46.5Z"/><path fill="currentColor" d="M181 36H215V48H196V55H213V67H196V84H181ZM220 42H255V53H244V80H232V53H220Z"/><path fill="#D9261C" fill-rule="evenodd" d="M106 91L128 30H150L172 91H154.5L150.5 79H127.5L123.5 91ZM131.5 67.5H146.5L139 45Z"/></symbol>
+<symbol id="logo" viewBox="0 8 260 96"><path class="ln" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="miter" stroke-miterlimit="20" d="M3 58.5H158l3.5 4 3.5-9 3.5 14L173.5 14l3.5 84 3.5-39.5H190l2.6-35 2.6 35H256"/><path fill="currentColor" d="M54.2 44.6A22.5 24 0 1 0 54.2 75.4L44.3 67.1A9.5 11 0 1 1 44.3 52.9Z"/><path fill="currentColor" fill-rule="evenodd" d="M60 36H89C99 36 104 42 104 49C104 55 100.5 59 95.5 61L105 82H90L82.5 63.5H74V82H60ZM74 46.5V54H86.5C89.5 54 91 52.5 91 50.2C91 48 89.5 46.5 86.5 46.5Z"/><path fill="currentColor" d="M181 36H215V48H196V55H213V67H196V84H181ZM218 36H256V48H243V84H231V48H218Z"/><path fill="#D9261C" fill-rule="evenodd" d="M106 91L128 30H150L172 91H154.5L150.5 79H127.5L123.5 91ZM131.5 67.5H146.5L139 45Z"/></symbol>
 <symbol id="pk" viewBox="0 0 64 40"><path d="M0 20H18l3 4 3-9 4 13 5-26 5 36 4-18H64" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="20"/></symbol>
 <symbol id="imp" viewBox="0 0 24 14"><path d="M0 7H8l2-5 3 10 2-5H24M19 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
-</svg>
+<symbol id="ik-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="ik-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol><symbol id="ik-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="ik-yt" viewBox="0 0 24 24"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol></svg>
 
 <header class="hd" id="hd">
  <div class="wrap">
   <a class="logo" href="/craftmedia-koncepcja/" aria-label="Craft Media - strona główna"><svg role="img" aria-label="CRAFT"><use href="#logo"/></svg></a>
-  <nav class="nav" aria-label="Menu główne">
-   <a href="/craftmedia-koncepcja/oferta/">Oferta</a><a href="/craftmedia-koncepcja/realizacje/">Realizacje</a><a href="/craftmedia-koncepcja/o-firmie/">O firmie</a><a href="/craftmedia-koncepcja/kontakt/">Kontakt</a>
-   <span class="sep" aria-hidden="true"></span>
-   <a class="soc" href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
-   <a class="soc" href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a>
-   <a class="soc" href="#" rel="nofollow" data-brak-adresu>TikTok</a>
-   <a class="soc" href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a>
-  </nav>
-  <a class="btn hd-tel" href="tel:+48501184577">501 184 577</a>
+  <div class="hd-r">
+   <div class="hd-top">
+    <a class="soc" href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-ig"/></svg></a>
+    <a class="soc" href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-fb"/></svg></a>
+    <a class="soc" href="#" rel="nofollow" data-brak-adresu aria-label="TikTok" title="TikTok"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-tt"/></svg></a>
+    <a class="soc" href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-yt"/></svg></a>
+    <a class="btn hd-tel" href="tel:+48501184577">501 184 577</a>
+   </div>
+   <nav class="nav" aria-label="Menu główne">
+   <a href="/craftmedia-koncepcja/o-firmie/">O firmie</a><a href="/craftmedia-koncepcja/oferta/">Oferta</a><a href="/craftmedia-koncepcja/realizacje/">Realizacje</a><a href="/craftmedia-koncepcja/realizacje/#filmy">Filmy</a><a href="/craftmedia-koncepcja/kontakt/">Kontakt</a>   </nav>
+  </div>
   <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
  </div>
 </header>
@@ -398,14 +470,15 @@ body.sub .hd{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.
   <li><a href="/craftmedia-koncepcja/oferta/">Oferta</a></li>
   <li class="mn-s"><a href="/craftmedia-koncepcja/car-audio/">Car audio</a></li><li class="mn-s"><a href="/craftmedia-koncepcja/multimedia/">Multimedia</a></li><li class="mn-s"><a href="/craftmedia-koncepcja/wygluszanie/">Wygłuszanie</a></li><li class="mn-s"><a href="/craftmedia-koncepcja/oklejanie-foliami/">Oklejanie foliami</a></li><li class="mn-s"><a href="/craftmedia-koncepcja/zabezpieczenia/">Zabezpieczenia</a></li><li class="mn-s"><a href="/craftmedia-koncepcja/lodzie-i-jachty/">Łodzie i jachty</a></li>
   <li><a href="/craftmedia-koncepcja/realizacje/">Realizacje</a></li>
+  <li><a href="/craftmedia-koncepcja/realizacje/#filmy">Filmy</a></li>
   <li><a href="/craftmedia-koncepcja/o-firmie/">O firmie</a></li>
   <li><a href="/craftmedia-koncepcja/kontakt/">Kontakt i dojazd</a></li>
  </ul>
  <div class="mnav-soc">
-  <a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
-  <a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a>
-  <a href="#" rel="nofollow" data-brak-adresu>TikTok</a>
-  <a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a>
+  <a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-ig"/></svg>Instagram</a>
+  <a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-fb"/></svg>Facebook</a>
+  <a href="#" rel="nofollow" data-brak-adresu><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-tt"/></svg>TikTok</a>
+  <a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-yt"/></svg>YouTube</a>
  </div>
  <div class="mnav-bot">
   <a class="btn" href="tel:+48501184577">Zadzwoń: 501 184 577</a>
@@ -432,7 +505,7 @@ body.sub .hd{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.
  <div class="wrap">
   <div class="sec-h">
    <div class="sig" aria-hidden="true"><svg><use href="#pk"/></svg></div>
-   <h2>Co montujemy</h2>
+   <h2>Co oferujemy</h2>
    <p>Sprzedaż i montaż sprzętu w jednym miejscu. Każdy element dopasowujemy tak, żeby nie odbierał funkcji wnętrza i wyglądał, jakby był w aucie od nowości.</p>
   </div>
   <div class="of-grid">
@@ -483,9 +556,9 @@ body.sub .hd{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.
    <p>Instagram, Facebook, TikTok i YouTube to nasze kanały - tam na bieżąco pokazujemy kolejne realizacje. Zajrzyj i napisz do nas tam, gdzie Ci wygodniej.</p>
   </div>
   <div class="social-b">
-   <a class="btn" href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener"><span>Instagram<small>@craftmedia.pl</small></span><svg aria-hidden="true"><use href="#imp"/></svg></a>
-   <a class="btn ol" href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener"><span>Facebook<small>craftmediapl</small></span><svg aria-hidden="true"><use href="#imp"/></svg></a>
-   <a class="btn ol" href="#" rel="nofollow" data-brak-adresu><span>TikTok</span><svg aria-hidden="true"><use href="#imp"/></svg></a><a class="btn ol" href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener"><span>YouTube</span><svg aria-hidden="true"><use href="#imp"/></svg></a>
+   <a class="btn" href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-ig"/></svg><span>Instagram<small>@craftmedia.pl</small></span><svg aria-hidden="true"><use href="#imp"/></svg></a>
+   <a class="btn ol" href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-fb"/></svg><span>Facebook<small>craftmediapl</small></span><svg aria-hidden="true"><use href="#imp"/></svg></a>
+   <a class="btn ol" href="#" rel="nofollow" data-brak-adresu><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-tt"/></svg><span>TikTok</span><svg aria-hidden="true"><use href="#imp"/></svg></a><a class="btn ol" href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-yt"/></svg><span>YouTube</span><svg aria-hidden="true"><use href="#imp"/></svg></a>
   </div>
  </div>
 </section>
@@ -525,10 +598,10 @@ body.sub .hd{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.
     <div><h3>Godziny pracy</h3><p>poniedziałek - piątek<br>9:00 - 17:00</p></div>
    </div>
    <div class="kt-soc">
-    <a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a>
-    <a href="#" rel="nofollow" data-brak-adresu>TikTok</a>
-    <a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-ig"/></svg>Instagram</a>
+    <a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-fb"/></svg>Facebook</a>
+    <a href="#" rel="nofollow" data-brak-adresu><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-tt"/></svg>TikTok</a>
+    <a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-yt"/></svg>YouTube</a>
    </div>
    <div class="mapa" id="mapa" data-src="https://maps.google.com/maps?q=ul.%20Potockich%2062%2C%2004-534%20Warszawa&amp;z=15&amp;output=embed" data-title="Mapa: ul. Potockich 62, Warszawa-Wawer"></div>
   </div>
@@ -568,7 +641,7 @@ body.sub .hd{background:#17191C;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.
    <div><h3>Oferta</h3><ul><li><a href="/craftmedia-koncepcja/car-audio/">Car audio</a></li><li><a href="/craftmedia-koncepcja/multimedia/">Multimedia</a></li><li><a href="/craftmedia-koncepcja/wygluszanie/">Wygłuszanie</a></li><li><a href="/craftmedia-koncepcja/oklejanie-foliami/">Oklejanie foliami</a></li><li><a href="/craftmedia-koncepcja/zabezpieczenia/">Zabezpieczenia</a></li><li><a href="/craftmedia-koncepcja/lodzie-i-jachty/">Łodzie i jachty</a></li></ul></div>
    <div><h3>Strona</h3><ul><li><a href="/craftmedia-koncepcja/realizacje/">Realizacje</a></li><li><a href="/craftmedia-koncepcja/realizacje/#filmy">Filmy</a></li><li><a href="/craftmedia-koncepcja/o-firmie/">O firmie</a></li><li><a href="/craftmedia-koncepcja/kontakt/">Kontakt</a></li><li><a href="/craftmedia-koncepcja/polityka-prywatnosci/">Polityka prywatności</a></li></ul></div>
    <div><h3>Kontakt</h3><ul><li><a href="tel:+48501184577">501 184 577</a></li><li><a href="mailto:info@craftmedia.pl">info@craftmedia.pl</a></li><li>ul. Potockich 62<br>04-534 Warszawa-Wawer</li><li>pon.-pt. 9:00-17:00</li></ul></div>
-   <div><h3>Obserwuj</h3><ul><li><a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener">Facebook</a></li><li><a href="#" rel="nofollow" data-brak-adresu>TikTok</a></li><li><a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+   <div><h3>Obserwuj</h3><ul><li><a href="https://www.instagram.com/craftmedia.pl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-ig"/></svg>Instagram</a></li><li><a href="https://www.facebook.com/craftmediapl/" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-fb"/></svg>Facebook</a></li><li><a href="#" rel="nofollow" data-brak-adresu><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-tt"/></svg>TikTok</a></li><li><a href="https://www.youtube.com/channel/UC-tFlHwbRUWR8imllZeRY6Q" target="_blank" rel="noopener"><svg class="ik" aria-hidden="true" focusable="false"><use href="#ik-yt"/></svg>YouTube</a></li></ul></div>
   </div>
   <div class="ft-bot">
    <span>© <span id="rok">2026</span> CRAFT Krzysztof Bujanowicz · NIP 1131270640</span>
@@ -610,6 +683,15 @@ d.querySelectorAll('.gal').forEach(function(r){var s=r.querySelector('.strip'),b
  function st(){var w=s.firstElementChild.getBoundingClientRect().width+14,i=Math.round(s.scrollLeft/w)+1,v=Math.max(1,Math.round(s.clientWidth/w));cn.textContent=(v>1?i+'-'+Math.min(n,i+v-1):i)+' / '+n;if(!bs.length)return;bs[0].disabled=s.scrollLeft<4;bs[1].disabled=s.scrollLeft+s.clientWidth>=s.scrollWidth-4}
  s.addEventListener('scroll',st,{passive:true});addEventListener('resize',st);st();
  bs.forEach(function(b){b.onclick=function(){var w=s.firstElementChild.getBoundingClientRect().width+14;s.scrollBy({left:w*(+b.dataset.s),behavior:'smooth'})}})});
+var mg=d.querySelector('.mk-grid');
+if(mg){var ms=[].slice.call(d.querySelectorAll('.mk-sek')),mt=[].slice.call(mg.querySelectorAll('.mk'));d.body.classList.add('mk-js');
+ function mk(s){ms.forEach(function(x){x.hidden=x.dataset.mk!==s});mt.forEach(function(a){a.toggleAttribute('aria-current',a.dataset.mk===s)})}
+ function route(jump){var h=decodeURIComponent(location.hash.slice(1)),el=h&&d.getElementById(h),sek=null;
+  if(h.indexOf('marka-')===0)sek=el;else if(el&&el.closest)sek=el.closest('.mk-sek');
+  mk(sek?sek.dataset.mk:null);
+  if(jump&&el&&(sek||h==='marki'))requestAnimationFrame(function(){el.scrollIntoView({behavior:'smooth',block:'start'})})}
+ addEventListener('hashchange',function(){route(true)});route(true);
+ d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)setTimeout(function(){route(true)},0)})}
 var lb=d.getElementById('lb'),li=d.getElementById('lbimg'),lc=d.getElementById('lbc'),lii=d.getElementById('lbi'),list=[],cur=0,last;
 function show(i){cur=(i+list.length)%list.length;var b=list[cur],im=b.querySelector('img');li.src=im.currentSrc||im.src;var big=new Image();big.onload=function(){if(list[cur]===b)li.src=b.dataset.big};setTimeout(function(){big.src=b.dataset.big},150);li.alt=im.alt;lc.textContent=b.dataset.cap||im.alt;lii.textContent=list.length>1?(cur+1)+' / '+list.length:'';d.getElementById('lbp').hidden=d.getElementById('lbn').hidden=list.length<2}
 function open(b){var g=b.closest('[data-g]');list=[].slice.call(g.querySelectorAll('[data-big]'));last=b;lb.classList.add('open');d.body.style.overflow='hidden';show(list.indexOf(b));d.getElementById('lbx').focus()}
